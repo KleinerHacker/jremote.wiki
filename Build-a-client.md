@@ -36,3 +36,24 @@ final RemoteClient clt = bld.build();
 ```
 Now the ``RemoteClient`` is created and ready to interact.
 ***
+Now you can open the client:
+```Java
+try {
+  clt.open();
+} catch (IOException e) {
+  ...
+}
+```
+With this call the client starts the keep alive system to try to connect the server. If the server is reachable the client connect to server immediately. After this the client ping the server frequenty and check that the client is known. If the connection is lost the client try to reconnect to server until client was closed or service is reachable. The connection state changes are observable via state listener on client.
+***
+Now we can interact with all client methods. We start with _Remote Model_ and _Observer_ proxies:
+```Java
+final MyModel myModel = clt.getData().getRemotePushModel(MyModel.class);
+myModel.get...
+```
+```Java
+final MyObserver myObserver = clt.getData().getRemotePushObserver(MyObserver.class);
+myObserver.add...
+```
+We can access the _Remote Model_ to get initial pushed data and get data if a change was observed. In the _Observer_ we store our listener which are called if the _Remote Model_ was changed by a server side push.
+***
