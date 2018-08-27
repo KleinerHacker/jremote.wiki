@@ -6,8 +6,8 @@ You put the host name and port you want to publish the service in the create met
 ***
 After you create the builder you can add a lot of services and clients. The server contains only a _control service_ that is opened. You need always an own implementation for this service. This is the only exption at the system does not create a proxy cause the logic is absolutly server specific. See how to create a control service. You can add the implementation here:
 ```Java 
-bld.withControlService(ControlImpl.class, ...);
-bld.withControlService(myControlImpl, ...);
+bld.withRemoteControlService(ControlImpl.class, ...);
+bld.withRemoteControlService(myControlImpl, ...);
 ```
 You can add one or more implementation or classes with empty constructor (is created atomatically).
 ***
