@@ -8,7 +8,7 @@ Control Service
 ***
 
 ## Client
-How to build a client
+[How to build a client](https://github.com/KleinerHacker/jremote/wiki/Build-a-client)
 ### Services
 Push Service<br/>
 Event Service
