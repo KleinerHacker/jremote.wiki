@@ -1,5 +1,12 @@
 # Architecture
-JRemote represents a network communication system that supports multi client registration on service with integrated push and control machanism.
+JRemote represents a network communication system that supports multi client registration on service with integrated push and control machanism. Client and server instance contains a life cycle model: 
+
+* ``Created`` (After creation / build)
+* ``Opened`` (After call ``open()``)
+* ``Closed`` (After call ``close()``)
+
+You can only go forward but not backward. So after you close the server or client you cannot reopen the same instance.
+
 ## Client Site
 ### Registration / Keep Alive
 A client register itself on server and startup a keep alive system to check that it is registered every time. The client ping the server and get a boolean value that the client is known. If this is not so the client try to re-register itself. If the server connection is lost, the keep alive system try to reconnect every time. This mechanism startup with calling ```open``` method.
