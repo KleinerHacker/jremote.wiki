@@ -12,5 +12,6 @@ The server opens a registration and a keep alive service to allow clients to reg
 There are two client proxies for all push and event services. Also the server can call events or update data on clients via this client proxies. If you call on server side a client proxy, all current registered clients are called so the clients are synchron. For each control service the server opens a new service for it. The control service must be implemented manually to do any action. Remember that an action on control service can lead to a push or event call.
 ## Network Protocol Implementation (Plugin)
 You need always a network protocol implementation to say which protocol is used on network base. This runs over the service loader mechanism so you can only use one implementation (can change in future). 
--
+
+---
 To see how to implement it, see examples and descriptions in this wiki.
