@@ -4,7 +4,7 @@
 ## Server
 [How to build a service](https://github.com/KleinerHacker/jremote/wiki/Build-a-service)
 ### Services
-Control Service
+[Control Service](https://github.com/KleinerHacker/jremote/wiki/Control-Service)
 ***
 
 ## Client
