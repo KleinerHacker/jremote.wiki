@@ -2,7 +2,7 @@
 [Hello World](https://github.com/KleinerHacker/jremote/wiki/Quick-Start-Hello-World)
 
 ## Server
-How to build a service
+[How to build a service](https://github.com/KleinerHacker/jremote/wiki/Build-a-service)
 ### Services
 Control Service
 ***
