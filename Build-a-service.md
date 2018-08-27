@@ -58,7 +58,7 @@ At the end you only must close the server. After you close it you cannot reopen 
 ```Java
 try {
   svr.close();
-} catch (IOException e) {
+} catch (Exception e) {
   ...
 }
 ```
