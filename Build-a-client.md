@@ -57,3 +57,26 @@ myObserver.add...
 ```
 We can access the _Remote Model_ to get initial pushed data and get data if a change was observed. In the _Observer_ we store our listener which are called if the _Remote Model_ was changed by a server side push.
 ***
+Also we can get the _Event Receiver_ to listen on server side event calls:
+```Java
+final MyReceiver myReceiver = clt.getData().getRemoteEventReceiver(MyReceiver.class);
+myReceiver.add...
+```
+Here we store all listener which are called in case of a server side event call.
+***
+Too, we can get a control service to call methods on server to interact with server:
+```Java
+final MyController myController = clt.getControl().getControlClient(MyController.class);
+... = myController.doAny(...);
+```
+It returns a proxy client to call method on server. A control function has any signature.
+***
+At the end you close the ``RemoteClient``:
+```Java
+try {
+  clt.close();
+} catch(EWxception e) {
+  ...
+}
+```
+The keep alive system is stopped, client is unregister from server and pull down its services.
