@@ -43,3 +43,23 @@ try {
 ```
 You need to wrap it with a try / catch block.
 ***
+Now you can act with all methods on the server instance. So you can get a push client proxy or an event client proxy to interact with all connected clients:
+```Java
+final MyPushService pushService = svr.getBroadcast().getPushClient(MyPushService.class);
+pushService.push...
+```
+```Java
+final MyEventService eventService = svr.getBroadcast().getEventClient(MyEventClient.class);
+eventService.fire...
+```
+After you get the client proxy object to can interact on the interface implementations to interact with all clients.
+***
+At the end you only must close the server. After you close it you cannot reopen this instance:
+```Java
+try {
+  svr.close();
+} catch (IOException e) {
+  ...
+}
+```
+You see you need a try / catch block, too.
