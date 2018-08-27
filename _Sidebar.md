@@ -10,14 +10,14 @@ Control Service
 ## Client
 How to build a client
 ### Services
-Push Service
+Push Service<br/>
 Event Service
 ### Data Holding
-Remote Model
-Remote Observer
+Remote Model<br/>
+Remote Observer<br/>
 Remote Receiver
 ***
 
 ## Network Protocol
-How to use a network protocol
+How to use a network protocol<br/>
 How to build a network protocol
