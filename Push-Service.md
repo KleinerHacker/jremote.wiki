@@ -30,7 +30,7 @@ With this method you update only one item in the list. The first parameter must 
 Please note that you should always implement ``equals`` and ``hashcode`` for used objects.
 
 ### Integration
-This interface can be added as _Push Service_ at client side and as _Push Client_ at server side:
+This interface can be added as _Push Service_ at client side and as _Push Client_ at server side via its builder:
 ```Java
 //Server Side
 bld.withPushClient(MyPushService.class);
