@@ -25,3 +25,6 @@ With this method you update only one item in the list. The first parameter must 
 * ``Add`` (Item will added to list)
 * ``Remove`` (Item will removed from list)
 * ``Update`` (Item is updated in list, __only usable for complex types, not for natives / Strings__)
+
+Please note that you should always implement ``equals`` and ``hashcode`` for used objects.
+***
