@@ -41,7 +41,7 @@ bld.withRemotePushService(MyPushService.class);
 ```
 If the server is opened you can get the proxy client.
 ### Usage
-On client side you cannot do anything with this cause the system creates a proxy with all needed logic. On server side you can get a client proxy to push to all clients:
+On client side you can do nothing with this cause the system creates a proxy with all needed logic. On server side you can get a client proxy to push to all clients:
 ```Java
 svr.getBroadcast().getPushClient(MyPushService.class).pushName("Alvine");
 ```
