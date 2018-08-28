@@ -10,7 +10,7 @@
 ## Client
 [How to build a client](https://github.com/KleinerHacker/jremote/wiki/Build-a-client)
 ### Services
-Push Service<br/>
+[Push Service](https://github.com/KleinerHacker/jremote/wiki/Push-Service)<br/>
 Event Service
 ### Data Holding
 Remote Model<br/>
