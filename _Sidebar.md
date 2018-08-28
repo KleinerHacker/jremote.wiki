@@ -22,3 +22,6 @@ Remote Receiver
 ### Network Protocol
 How to use a network protocol<br/>
 How to build a network protocol
+### Configuration
+How to use a configuration<br/>
+How to build a configuration
