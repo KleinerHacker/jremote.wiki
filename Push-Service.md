@@ -1,3 +1,4 @@
+### Classes
 To create a push service we start with an interface. We need the following annotations in this step:
 * ``RemotePushService`` (Mark an interface as _Push Service_)
 * ``Push`` (Mark a method as _Push Method_)
@@ -27,4 +28,20 @@ With this method you update only one item in the list. The first parameter must 
 * ``Update`` (Item is updated in list, __only usable for complex types, not for natives / Strings__)
 
 Please note that you should always implement ``equals`` and ``hashcode`` for used objects.
-***
+
+### Integration
+This interface can be added as _Push Service_ at client side and as _Push Client_ at server side:
+```Java
+//Server Side
+bld.withPushClient(MyPushService.class);
+```
+```Java
+//Client Side
+bld.withRemotePushService(MyPushService.class);
+```
+If the server is opened you can get the proxy client.
+### Usage
+On client side you cannot do anything with this cause the system creates a proxy with all needed logic. On server side you can get a client proxy to push to all clients:
+```Java
+svr.getBroadcast().getPushClient(MyPushService.class).pushName("Alvine");
+```
