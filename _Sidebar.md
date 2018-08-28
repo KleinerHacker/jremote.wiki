@@ -18,6 +18,7 @@ Remote Observer<br/>
 Remote Receiver
 ***
 
-## Network Protocol
+## Extensions
+### Network Protocol
 How to use a network protocol<br/>
 How to build a network protocol
