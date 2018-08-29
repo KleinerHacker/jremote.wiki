@@ -11,7 +11,7 @@
 [How to build a client](https://github.com/KleinerHacker/jremote/wiki/Build-a-client)
 ### Services
 [Push Service](https://github.com/KleinerHacker/jremote/wiki/Push-Service)<br/>
-Event Service
+[Event Service](https://github.com/KleinerHacker/jremote/wiki/Event-Service)
 ### Data Holding
 Remote Model<br/>
 Remote Observer<br/>
