@@ -12,3 +12,4 @@ public interface MyEventService {
 }
 ```
 As target event class and target event you link to the _Event Receiver_ within the event listener to call on client side.
+### Usage
