@@ -20,7 +20,7 @@ You can add this service as a service on client side and as a client proxy on se
 bld.withEventClient(MyEventService.class);
 ```
 ```Java
-//Java Side
+//Client Side
 bld.withRemoteEventService(MyEventService.class);
 ```
 You add it with the builder.
